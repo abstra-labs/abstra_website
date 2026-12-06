@@ -1,0 +1,23 @@
+# ABSTRA® — Full Context
+
+> Independent creative house connecting ideas, imagery, and technology—turning concepts into identities and digital experiences.
+
+## About
+ABSTRA® is an independent creative house. From concept to camera lens to code, we bring every part of the picture together.
+
+## Capabilities
+- **Identity & strategy**: Brand strategy, visual identity, positioning.
+- **Image & direction**: Creative direction, photography, campaigns.
+- **Digital experiences**: Websites, applications, interactive design.
+- **Ideas in motion**: Content, creative technology, experimentation.
+
+## Process — Not Just Another Creative House
+- **01 / THE SPARK**: A conversation, a hunch, an obsession—we start by finding what makes an idea worth chasing.
+- **02 / THE THINKING**: We strip away the noise to uncover the angle, feeling, and direction that only we would take.
+- **03 / THE MAKING**: We experiment across image, form, and code until the concept feels unmistakably alive.
+- **04 / THE RELEASE**: We refine the details and put something original into the world—built to resonate, not just exist.
+
+## Contact
+- Email: studiosabstra@gmail.com
+- Sitemap: /sitemap.xml
+- Robots: /robots.txt
